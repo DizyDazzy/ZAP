@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAP Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="welcome-screen">
+    <h1>ZAP</h1>
+    <button id="signup-btn">Sign Up</button>
+    <button id="login-btn">Log In</button>
+  </div>
+
+  <div class="auth-screen hidden">
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button id="auth-submit">Submit</button>
+  </div>
+
+  <div class="home-screen hidden">
+    <h2>Welcome, <span id="user-display"></span></h2>
+    <input type="file" id="image-upload">
+    <button id="post-btn">Post</button>
+    <div id="feed"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
